@@ -4,14 +4,16 @@ React Native (Expo SDK 58) Android app — Termux setup helper and authorized ro
 
 ## Download APK
 
-Download the ready-to-install Android APK (`v1.0.0`) from the [Releases](https://github.com/vkeshari465-ui/router-security-assistant/releases/tag/v1.0.0) page.
+- **Direct download:** [RouterSecurityAssistant.apk (34 MB)](https://github.com/vkeshari465-ui/router-security-assistant/raw/main/releases/RouterSecurityAssistant.apk)
+- **File in repo:** [releases/RouterSecurityAssistant.apk](https://github.com/vkeshari465-ui/router-security-assistant/blob/main/releases/RouterSecurityAssistant.apk)
 
+### APK Details
 - **Package Name:** `com.example.routersecurityassistant`
 - **Version:** `1.0.0` (`versionCode: 1`)
 - **Android Support:** Android 7.0+ (`minSdkVersion 24`, `targetSdkVersion 36`)
 - **Architectures:** `arm64-v8a`, `armeabi-v7a`
 - **Signed with:** Debug keystore (for direct testing/sideloading)
-- **SHA-256 (`RouterSecurityAssistant.apk`):** `1c35707cc546e95bdb79e02883ab35dcdae38b0970021a6678bfa93edc292336`
+- **SHA-256:** `1c35707cc546e95bdb79e02883ab35dcdae38b0970021a6678bfa93edc292336`
 
 ## Features
 
